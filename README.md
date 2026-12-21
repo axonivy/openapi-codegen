@@ -95,4 +95,4 @@ RestClients:
 2. Go to Github [releases](releases) and edit the latest draft release. 
    - set the 'tag' to the one which was just produced by the previous release run
    - publish it as latest release
-3. Update the `openapi.codegen.tool.version` property, stated in the associated [ivy-parent-pom](https://github.com/axonivy/core/tree/master/maven/java-api/ivy-project-parent/pom.xml).
+3. Update the `openapi.codegen.tool.version` property, stated in the associated [ivy-parent-pom](https://github.com/axonivy/core/tree/main/maven/java-api/ivy-project-parent/pom.xml).
